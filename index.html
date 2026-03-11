@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>OrderIn - Food Delivery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">Order<span>in</span></div>
+
+    <nav>
+        <a class="active" href="#">Home</a>
+        <a href="#">Browse Menu</a>
+        <a href="#">Special Offers</a>
+        <a href="#">Restaurants</a>
+        <a href="#">Track Order</a>
+    </nav>
+
+    <div class="nav-right">
+        <div class="cart">🛒 ₹ 1,249</div>
+        <button class="login-btn">Login / Signup</button>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-left">
+        <p class="tagline">Order Restaurant food, takeaway and groceries.</p>
+
+        <h1>
+            Feast Your Senses,<br>
+            <span>Fast and Fresh</span>
+        </h1>
+
+        <p class="subtitle">Enter a pincode to see what we deliver</p>
+
+       <div class="search-box">
+    <input type="text" id="pincode" placeholder="e.g. 500034">
+    <button onclick="validatePincode()">Search</button>
+</div>
+    </div>
+
+    <div class="hero-right">
+    <div class="card card-left">
+        <span class="step">1</span>
+        <p><b>Order Received</b> <span class="dot"></span> now</p>
+        <p>Restaurant Accepted! ✅</p>
+        <p>Your meal is being prepared with care.</p>
+    </div>
+
+    <div class="card">
+        <span class="step">2</span>
+        <p><b>Delivery</b> ● 5 mins ago</p>
+        <p>Rider Assigned 🚲</p>
+        <p>Meet Alex! Tracking link sent to your phone.</p>
+    </div>
+</div>
+</section>
+
+<section class="deals">
+    <div class="deals-header">
+        <h2>Up to -40% 🎉 <span>Exclusive Deals</span></h2>
+
+        <div class="filters">
+            <button>Vegan</button>
+            <button>Sushi</button>
+            <button>Pizza & Fast food</button>
+            <button class="active">Others</button>
+            <a href="#">View All Deals →</a>
+        </div>
+    </div>
+
+    <div class="deal-cards">
+        <div class="deal-card">
+            <span class="discount">-40%</span>
+            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349" alt="">
+            <div class="card-content">
+                <small>RESTAURANT</small>
+                <h3>Biryani House Jubilee Hills</h3>
+            </div>
+        </div>
+
+        <div class="deal-card">
+            <span class="discount">-20%</span>
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c" alt="">
+            <div class="card-content">
+                <small>RESTAURANT</small>
+                <h3>Grand Bawarchi Cafe, Hyderabad</h3>
+            </div>
+        </div>
+
+        <div class="deal-card">
+            <span class="discount">-17%</span>
+            <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" alt="">
+            <div class="card-content">
+                <small>RESTAURANT</small>
+                <h3>Butterbrot Bakery and Cafe</h3>
+            </div>
+        </div>
+    </div>
+</section>
+<hr class="section-line">
+<section class="categories">
+    <h2>Order.in Popular Categories 😍</h2>
+    <div class="category-grid">
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd" alt="">
+            <h4>Burgers & Fast food</h4>
+            <p>21 Restaurants</p>
+        </div>
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe" alt="">
+            <h4>Salads</h4>
+            <p>32 Restaurants</p>
+        </div>
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9" alt="">
+            <h4>Pasta & Casuals</h4>
+            <p>4 Restaurants</p>
+        </div>
+
+        <div class="category-card">
+            <img src="https://cdn.pixabay.com/photo/2020/05/17/04/22/pizza-5179939_1280.jpg" alt="">
+            <h4>Pizza</h4>
+            <p>32 Restaurants</p>
+        </div>
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2" alt="">
+            <h4>Breakfast</h4>
+            <p>4 Restaurants</p>
+        </div>
+
+        <div class="category-card">
+            <img src="https://wallpaperaccess.com/full/2135725.jpg" alt="">
+            <h4>Soups</h4>
+            <p>32 Restaurants</p>
+        </div>
+    </div>
+</section>
+
+<hr class="section-line">
+
+<section class="popular-restaurants">
+    <h2>Popular Restaurants</h2>
+
+    <div class="restaurant-grid">
+        <div class="restaurant-card yellow">
+            <div class="top">Burgers</div>
+            <div class="bottom">McDonald's (Delhi)</div>
+        </div>
+
+        <div class="restaurant-card green">
+            <div class="top">Pizza</div>
+            <div class="bottom">Domino's Pizza (Mumbai)</div>
+        </div>
+
+        <div class="restaurant-card red">
+            <div class="top">Fried<br>Chicken</div>
+            <div class="bottom">KFC (Kolkata)</div>
+        </div>
+
+        <div class="restaurant-card blue">
+            <div class="top">Coffee</div>
+            <div class="bottom">Starbucks Coffee</div>
+        </div>
+
+        <div class="restaurant-card orange">
+            <div class="top">BK</div>
+            <div class="bottom">Burger King (Pune)</div>
+        </div>
+
+        <div class="restaurant-card darkorange">
+            <div class="top">Sweets</div>
+            <div class="bottom">Haldiram's</div>
+        </div>
+    </div>
+</section>
+
+<section class="app-section">
+    <div class="app-container">
+
+        <div class="app-image">
+            <img src="https://images.unsplash.com/photo-1556742044-3c52d6e88c62?w=800&h=600&fit=crop" alt="">
+        </div>
+
+        <div class="app-content">
+            <h2>Order<span>ing</span> is more</h2>
+
+            <div class="pill">
+              <span>Personalised</span>
+                 & Instant
+            </div>
+
+            <p>Download the Order.in app for faster ordering</p>
+
+            <div class="store-buttons">
+                <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="">
+            </div>
+        </div>
+
+    </div>
+</section>
+<section class="join-section">
+
+    <!-- Partner -->
+    <div class="join-card dark">
+        <div class="join-text">
+            <span class="tag">Earn more with lower fees</span>
+            <p class="signup">Signup as a business</p>
+            <h2>Partner with us</h2>
+            <button>Get Started</button>
+        </div>
+
+        <div class="join-image">
+            <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=600&h=800&fit=crop" alt="">
+        </div>
+    </div>
+
+    <!-- Rider -->
+    <div class="join-card brown">
+        <div class="join-text">
+            <span class="tag">Avail exclusive perks</span>
+            <p class="signup">Signup as a rider</p>
+            <h2>Ride with us</h2>
+            <button>Get Started</button>
+        </div>
+
+        <div class="join-image">
+            <img src="https://images.unsplash.com/photo-1526367790999-0150786686a2?w=600&h=800&fit=crop" alt="">
+        </div>
+    </div>
+
+</section>
+
+<section class="about-section">
+
+    <h2>Know more about us!</h2>
+
+    <!-- Tabs -->
+    <div class="about-tabs">
+        <button class="active">Frequent Questions</button>
+        <button>Who we are?</button>
+        <button>Partner Program</button>
+        <button>Help & Support</button>
+    </div>
+
+    <div class="about-content">
+
+        <!-- Left FAQ -->
+        <div class="faq-box">
+            <button class="faq active">How does Order.in work?</button>
+            <button class="faq">What payment methods are accepted?</button>
+            <button class="faq">Can I track my order in real-time?</button>
+            <button class="faq">Are there any special discounts or promotions available?</button>
+            <button class="faq">Is Order.in available in my area?</button>
+        </div>
+
+        <!-- Right Steps -->
+        <div class="steps">
+            <div class="step-card">
+                <div class="icon">🍔</div>
+                <h4>Place an Order!</h4>
+                <p>Place order through our website or Mobile app</p>
+            </div>
+
+            <div class="step-card">
+                <div class="icon">🔍</div>
+                <h4>Track Progress</h4>
+                <p>You can track your order status with delivery time</p>
+            </div>
+
+            <div class="step-card">
+                <div class="icon">📱</div>
+                <h4>Get your Order!</h4>
+                <p>Receive your order at a lightning fast speed!</p>
+            </div>
+        </div>
+
+    </div>
+
+    <p class="about-text">
+        Order.in simplifies the food ordering process. Browse through our diverse menu,
+        select your favorite dishes, and proceed to checkout. Your delicious meal will
+        be on its way to your doorstep in no time!
+    </p>
+
+</section>
+
+<section class="stats-section">
+
+    <div class="stat">
+        <h2>546+</h2>
+        <p>Registered Riders</p>
+    </div>
+
+    <span class="divider"></span>
+
+    <div class="stat">
+        <h2>789,900+</h2>
+        <p>Orders Delivered</p>
+    </div>
+
+    <span class="divider"></span>
+
+    <div class="stat">
+        <h2>690+</h2>
+        <p>Restaurants Partnered</p>
+    </div>
+
+    <span class="divider"></span>
+
+    <div class="stat">
+        <h2>17,457+</h2>
+        <p>Food items</p>
+    </div>
+
+</section>
+
+<footer class="footer">
+
+  <div class="footer-top">
+
+    <!-- Brand -->
+    <div class="footer-col brand">
+      <h2>Order<span>.in</span></h2>
+
+      <div class="store-btns">
+        <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="">
+      </div>
+
+      <p class="company">
+        Company # 490039-445, Registered with House of companies.
+      </p>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="footer-col newsletter">
+      <h4>Get Exclusive Deals in your Inbox</h4>
+
+     <div class="subscribe-box">
+    <input type="email" id="email" placeholder="youremail@gmail.com">
+    <button onclick="validateEmail()">Subscribe</button>
+</div>
+
+      <p class="policy">
+        we wont spam, read our <a href="#">email policy</a>
+      </p>
+
+      <div class="socials">
+        <span>f</span>
+        <span>📷</span>
+        <span>🎵</span>
+        <span>👻</span>
+      </div>
+    </div>
+
+    <!-- Legal -->
+    <div class="footer-col">
+      <h4>Legal Pages</h4>
+      <a href="#">Terms and conditions</a>  
+      <a href="#">Privacy</a>
+      <a href="#">Cookies</a>
+      <a href="#">Modern Slavery Statement</a>
+    </div>
+
+    <!-- Links -->
+    <div class="footer-col">
+      <h4>Important Links</h4>
+      <a href="#">Get help</a>
+      <a href="#">Add your restaurant</a>
+      <a href="#">Sign up to deliver</a>
+      <a href="#">Create a business account</a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>Order.in Designed by Akash.</p>
+    <div class="bottom-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms</a>
+      <a href="#">Pricing</a>
+      <a href="#">Do not sell or share my personal information</a>
+    </div>
+  </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
